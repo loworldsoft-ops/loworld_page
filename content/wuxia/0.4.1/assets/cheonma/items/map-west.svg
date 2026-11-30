@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><defs>
+<radialGradient id="p" cx=".42" cy=".36" r=".85"><stop offset="0" stop-color="#efe5d0"/><stop offset="1" stop-color="#dccfb4"/></radialGradient>
+<linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a443d" stop-opacity=".1"/><stop offset="1" stop-color="#4a443d" stop-opacity=".62"/></linearGradient>
+<filter id="i" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+</defs><rect width="128" height="128" rx="10.24" fill="url(#p)"/><g filter="url(#i)"><rect x="24" y="28" width="80" height="72" rx="4" fill="#dccfb4" stroke="#1b1917" stroke-width="5"/><rect x="16" y="22" width="12" height="84" rx="4" fill="#1b1917"/><rect x="100" y="22" width="12" height="84" rx="4" fill="#1b1917"/><path d="M36 68 L48 52 L60 66 L74 48 L88 68" fill="none" stroke="#4a443d" stroke-width="3"/><path d="M88 78 Q64 72 36 44" fill="none" stroke="#a4281e" stroke-width="4.5" stroke-linecap="round"/></g></svg>

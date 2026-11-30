@@ -1,0 +1,1 @@
+import {c4 as _}from'./main-N4USEFME.js';var i=new _("HW_MAP_RENDERER");function a(r){if(!r)return "\u{1F310}";let e=r.trim().toUpperCase();if(!/^[A-Z]{2}$/.test(e))return "\u{1F310}";let o=127462;return String.fromCodePoint(o+(e.charCodeAt(0)-65),o+(e.charCodeAt(1)-65))}export{a,i};

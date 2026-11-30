@@ -1,0 +1,1247 @@
+{
+  "STORY_ITEM_ICON_DATASET_BASE": "/assets/novel/item-icons",
+  "STORY_ITEM_ICON_MEDIA_BY_ID": {
+    "amulet-medallion-01": {
+      "path": "png/amulet/amulet-medallion-01.webp",
+      "kind": "raster"
+    },
+    "amulet-medallion-02": {
+      "path": "png/amulet/amulet-medallion-02.webp",
+      "kind": "raster"
+    },
+    "amulet-medallion-03": {
+      "path": "png/amulet/amulet-medallion-03.webp",
+      "kind": "raster"
+    },
+    "amulet-medallion-04": {
+      "path": "png/amulet/amulet-medallion-04.webp",
+      "kind": "raster"
+    },
+    "amulet-pendant-01": {
+      "path": "png/amulet/amulet-pendant-01.webp",
+      "kind": "raster"
+    },
+    "amulet-pendant-02": {
+      "path": "png/amulet/amulet-pendant-02.webp",
+      "kind": "raster"
+    },
+    "amulet-pendant-03": {
+      "path": "png/amulet/amulet-pendant-03.webp",
+      "kind": "raster"
+    },
+    "amulet-pendant-04": {
+      "path": "png/amulet/amulet-pendant-04.webp",
+      "kind": "raster"
+    },
+    "amulet-pendant-05": {
+      "path": "png/amulet/amulet-pendant-05.webp",
+      "kind": "raster"
+    },
+    "amulet-relic-01": {
+      "path": "png/amulet/amulet-relic-01.webp",
+      "kind": "raster"
+    },
+    "amulet-relic-02": {
+      "path": "png/amulet/amulet-relic-02.webp",
+      "kind": "raster"
+    },
+    "amulet-royal-01": {
+      "path": "png/amulet/amulet-royal-01.webp",
+      "kind": "raster"
+    },
+    "amulet-royal-02": {
+      "path": "png/amulet/amulet-royal-02.webp",
+      "kind": "raster"
+    },
+    "amulet-rune-01": {
+      "path": "png/amulet/amulet-rune-01.webp",
+      "kind": "raster"
+    },
+    "amulet-rune-02": {
+      "path": "png/amulet/amulet-rune-02.webp",
+      "kind": "raster"
+    },
+    "amulet-rune-03": {
+      "path": "png/amulet/amulet-rune-03.webp",
+      "kind": "raster"
+    },
+    "amulet-talisman-01": {
+      "path": "png/amulet/amulet-talisman-01.webp",
+      "kind": "raster"
+    },
+    "amulet-talisman-02": {
+      "path": "png/amulet/amulet-talisman-02.webp",
+      "kind": "raster"
+    },
+    "amulet-talisman-03": {
+      "path": "png/amulet/amulet-talisman-03.webp",
+      "kind": "raster"
+    },
+    "amulet-talisman-04": {
+      "path": "png/amulet/amulet-talisman-04.webp",
+      "kind": "raster"
+    },
+    "armor-cloth-01": {
+      "path": "png/armor/armor-cloth-01.webp",
+      "kind": "raster"
+    },
+    "armor-cloth-02": {
+      "path": "png/armor/armor-cloth-02.webp",
+      "kind": "raster"
+    },
+    "armor-cloth-03": {
+      "path": "png/armor/armor-cloth-03.webp",
+      "kind": "raster"
+    },
+    "armor-cloth-04": {
+      "path": "png/armor/armor-cloth-04.webp",
+      "kind": "raster"
+    },
+    "armor-heavy-01": {
+      "path": "png/armor/armor-heavy-01.webp",
+      "kind": "raster"
+    },
+    "armor-heavy-02": {
+      "path": "png/armor/armor-heavy-02.webp",
+      "kind": "raster"
+    },
+    "armor-heavy-03": {
+      "path": "png/armor/armor-heavy-03.webp",
+      "kind": "raster"
+    },
+    "armor-leather-01": {
+      "path": "png/armor/armor-leather-01.webp",
+      "kind": "raster"
+    },
+    "armor-leather-02": {
+      "path": "png/armor/armor-leather-02.webp",
+      "kind": "raster"
+    },
+    "armor-leather-03": {
+      "path": "png/armor/armor-leather-03.webp",
+      "kind": "raster"
+    },
+    "armor-leather-04": {
+      "path": "png/armor/armor-leather-04.webp",
+      "kind": "raster"
+    },
+    "armor-leather-05": {
+      "path": "png/armor/armor-leather-05.webp",
+      "kind": "raster"
+    },
+    "armor-mystic-01": {
+      "path": "png/armor/armor-mystic-01.webp",
+      "kind": "raster"
+    },
+    "armor-mystic-02": {
+      "path": "png/armor/armor-mystic-02.webp",
+      "kind": "raster"
+    },
+    "armor-plate-01": {
+      "path": "png/armor/armor-plate-01.webp",
+      "kind": "raster"
+    },
+    "armor-plate-02": {
+      "path": "png/armor/armor-plate-02.webp",
+      "kind": "raster"
+    },
+    "armor-plate-03": {
+      "path": "png/armor/armor-plate-03.webp",
+      "kind": "raster"
+    },
+    "armor-plate-04": {
+      "path": "png/armor/armor-plate-04.webp",
+      "kind": "raster"
+    },
+    "armor-relic-01": {
+      "path": "png/armor/armor-relic-01.webp",
+      "kind": "raster"
+    },
+    "armor-relic-02": {
+      "path": "png/armor/armor-relic-02.webp",
+      "kind": "raster"
+    },
+    "belt-leather-01": {
+      "path": "png/belt/belt-leather-01.webp",
+      "kind": "raster"
+    },
+    "belt-leather-02": {
+      "path": "png/belt/belt-leather-02.webp",
+      "kind": "raster"
+    },
+    "belt-leather-03": {
+      "path": "png/belt/belt-leather-03.webp",
+      "kind": "raster"
+    },
+    "belt-leather-04": {
+      "path": "png/belt/belt-leather-04.webp",
+      "kind": "raster"
+    },
+    "belt-mystic-01": {
+      "path": "png/belt/belt-mystic-01.webp",
+      "kind": "raster"
+    },
+    "belt-mystic-02": {
+      "path": "png/belt/belt-mystic-02.webp",
+      "kind": "raster"
+    },
+    "belt-mystic-03": {
+      "path": "png/belt/belt-mystic-03.webp",
+      "kind": "raster"
+    },
+    "belt-plated-01": {
+      "path": "png/belt/belt-plated-01.webp",
+      "kind": "raster"
+    },
+    "belt-plated-02": {
+      "path": "png/belt/belt-plated-02.webp",
+      "kind": "raster"
+    },
+    "belt-plated-03": {
+      "path": "png/belt/belt-plated-03.webp",
+      "kind": "raster"
+    },
+    "belt-relic-01": {
+      "path": "png/belt/belt-relic-01.webp",
+      "kind": "raster"
+    },
+    "belt-relic-02": {
+      "path": "png/belt/belt-relic-02.webp",
+      "kind": "raster"
+    },
+    "belt-relic-03": {
+      "path": "png/belt/belt-relic-03.webp",
+      "kind": "raster"
+    },
+    "belt-sash-01": {
+      "path": "png/belt/belt-sash-01.webp",
+      "kind": "raster"
+    },
+    "belt-sash-02": {
+      "path": "png/belt/belt-sash-02.webp",
+      "kind": "raster"
+    },
+    "belt-sash-03": {
+      "path": "png/belt/belt-sash-03.webp",
+      "kind": "raster"
+    },
+    "belt-sash-04": {
+      "path": "png/belt/belt-sash-04.webp",
+      "kind": "raster"
+    },
+    "belt-utility-01": {
+      "path": "png/belt/belt-utility-01.webp",
+      "kind": "raster"
+    },
+    "belt-utility-02": {
+      "path": "png/belt/belt-utility-02.webp",
+      "kind": "raster"
+    },
+    "belt-utility-03": {
+      "path": "png/belt/belt-utility-03.webp",
+      "kind": "raster"
+    },
+    "boots-cloth-01": {
+      "path": "png/boots/boots-cloth-01.webp",
+      "kind": "raster"
+    },
+    "boots-cloth-02": {
+      "path": "png/boots/boots-cloth-02.webp",
+      "kind": "raster"
+    },
+    "boots-cloth-03": {
+      "path": "png/boots/boots-cloth-03.webp",
+      "kind": "raster"
+    },
+    "boots-greaves-01": {
+      "path": "png/boots/boots-greaves-01.webp",
+      "kind": "raster"
+    },
+    "boots-greaves-02": {
+      "path": "png/boots/boots-greaves-02.webp",
+      "kind": "raster"
+    },
+    "boots-greaves-03": {
+      "path": "png/boots/boots-greaves-03.webp",
+      "kind": "raster"
+    },
+    "boots-leather-01": {
+      "path": "png/boots/boots-leather-01.webp",
+      "kind": "raster"
+    },
+    "boots-leather-02": {
+      "path": "png/boots/boots-leather-02.webp",
+      "kind": "raster"
+    },
+    "boots-leather-03": {
+      "path": "png/boots/boots-leather-03.webp",
+      "kind": "raster"
+    },
+    "boots-leather-04": {
+      "path": "png/boots/boots-leather-04.webp",
+      "kind": "raster"
+    },
+    "boots-mystic-01": {
+      "path": "png/boots/boots-mystic-01.webp",
+      "kind": "raster"
+    },
+    "boots-mystic-02": {
+      "path": "png/boots/boots-mystic-02.webp",
+      "kind": "raster"
+    },
+    "boots-mystic-03": {
+      "path": "png/boots/boots-mystic-03.webp",
+      "kind": "raster"
+    },
+    "boots-relic-01": {
+      "path": "png/boots/boots-relic-01.webp",
+      "kind": "raster"
+    },
+    "boots-relic-02": {
+      "path": "png/boots/boots-relic-02.webp",
+      "kind": "raster"
+    },
+    "boots-relic-03": {
+      "path": "png/boots/boots-relic-03.webp",
+      "kind": "raster"
+    },
+    "boots-travel-01": {
+      "path": "png/boots/boots-travel-01.webp",
+      "kind": "raster"
+    },
+    "boots-travel-02": {
+      "path": "png/boots/boots-travel-02.webp",
+      "kind": "raster"
+    },
+    "boots-travel-03": {
+      "path": "png/boots/boots-travel-03.webp",
+      "kind": "raster"
+    },
+    "boots-travel-04": {
+      "path": "png/boots/boots-travel-04.webp",
+      "kind": "raster"
+    },
+    "gcb": {
+      "path": "png/gem/gcb.webp",
+      "kind": "raster"
+    },
+    "gcg": {
+      "path": "png/gem/gcg.webp",
+      "kind": "raster"
+    },
+    "gcr": {
+      "path": "png/gem/gcr.webp",
+      "kind": "raster"
+    },
+    "gcv": {
+      "path": "png/gem/gcv.webp",
+      "kind": "raster"
+    },
+    "gcw": {
+      "path": "png/gem/gcw.webp",
+      "kind": "raster"
+    },
+    "gcy": {
+      "path": "png/gem/gcy.webp",
+      "kind": "raster"
+    },
+    "gfb": {
+      "path": "png/gem/gfb.webp",
+      "kind": "raster"
+    },
+    "gfg": {
+      "path": "png/gem/gfg.webp",
+      "kind": "raster"
+    },
+    "gfr": {
+      "path": "png/gem/gfr.webp",
+      "kind": "raster"
+    },
+    "gfv": {
+      "path": "png/gem/gfv.webp",
+      "kind": "raster"
+    },
+    "gfw": {
+      "path": "png/gem/gfw.webp",
+      "kind": "raster"
+    },
+    "gfy": {
+      "path": "png/gem/gfy.webp",
+      "kind": "raster"
+    },
+    "glb": {
+      "path": "png/gem/glb.webp",
+      "kind": "raster"
+    },
+    "glg": {
+      "path": "png/gem/glg.webp",
+      "kind": "raster"
+    },
+    "gloves-claw-01": {
+      "path": "png/gloves/gloves-claw-01.webp",
+      "kind": "raster"
+    },
+    "gloves-claw-02": {
+      "path": "png/gloves/gloves-claw-02.webp",
+      "kind": "raster"
+    },
+    "gloves-claw-03": {
+      "path": "png/gloves/gloves-claw-03.webp",
+      "kind": "raster"
+    },
+    "gloves-cloth-01": {
+      "path": "png/gloves/gloves-cloth-01.webp",
+      "kind": "raster"
+    },
+    "gloves-cloth-02": {
+      "path": "png/gloves/gloves-cloth-02.webp",
+      "kind": "raster"
+    },
+    "gloves-cloth-03": {
+      "path": "png/gloves/gloves-cloth-03.webp",
+      "kind": "raster"
+    },
+    "gloves-gauntlet-01": {
+      "path": "png/gloves/gloves-gauntlet-01.webp",
+      "kind": "raster"
+    },
+    "gloves-gauntlet-02": {
+      "path": "png/gloves/gloves-gauntlet-02.webp",
+      "kind": "raster"
+    },
+    "gloves-gauntlet-03": {
+      "path": "png/gloves/gloves-gauntlet-03.webp",
+      "kind": "raster"
+    },
+    "gloves-gauntlet-04": {
+      "path": "png/gloves/gloves-gauntlet-04.webp",
+      "kind": "raster"
+    },
+    "gloves-leather-01": {
+      "path": "png/gloves/gloves-leather-01.webp",
+      "kind": "raster"
+    },
+    "gloves-leather-02": {
+      "path": "png/gloves/gloves-leather-02.webp",
+      "kind": "raster"
+    },
+    "gloves-leather-03": {
+      "path": "png/gloves/gloves-leather-03.webp",
+      "kind": "raster"
+    },
+    "gloves-leather-04": {
+      "path": "png/gloves/gloves-leather-04.webp",
+      "kind": "raster"
+    },
+    "gloves-mystic-01": {
+      "path": "png/gloves/gloves-mystic-01.webp",
+      "kind": "raster"
+    },
+    "gloves-mystic-02": {
+      "path": "png/gloves/gloves-mystic-02.webp",
+      "kind": "raster"
+    },
+    "gloves-mystic-03": {
+      "path": "png/gloves/gloves-mystic-03.webp",
+      "kind": "raster"
+    },
+    "gloves-relic-01": {
+      "path": "png/gloves/gloves-relic-01.webp",
+      "kind": "raster"
+    },
+    "gloves-relic-02": {
+      "path": "png/gloves/gloves-relic-02.webp",
+      "kind": "raster"
+    },
+    "gloves-relic-03": {
+      "path": "png/gloves/gloves-relic-03.webp",
+      "kind": "raster"
+    },
+    "glr": {
+      "path": "png/gem/glr.webp",
+      "kind": "raster"
+    },
+    "glw": {
+      "path": "png/gem/glw.webp",
+      "kind": "raster"
+    },
+    "gly": {
+      "path": "png/gem/gly.webp",
+      "kind": "raster"
+    },
+    "gpb": {
+      "path": "png/gem/gpb.webp",
+      "kind": "raster"
+    },
+    "gpg": {
+      "path": "png/gem/gpg.webp",
+      "kind": "raster"
+    },
+    "gpr": {
+      "path": "png/gem/gpr.webp",
+      "kind": "raster"
+    },
+    "gpv": {
+      "path": "png/gem/gpv.webp",
+      "kind": "raster"
+    },
+    "gpw": {
+      "path": "png/gem/gpw.webp",
+      "kind": "raster"
+    },
+    "gpy": {
+      "path": "png/gem/gpy.webp",
+      "kind": "raster"
+    },
+    "gsb": {
+      "path": "png/gem/gsb.webp",
+      "kind": "raster"
+    },
+    "gsg": {
+      "path": "png/gem/gsg.webp",
+      "kind": "raster"
+    },
+    "gsr": {
+      "path": "png/gem/gsr.webp",
+      "kind": "raster"
+    },
+    "gsv": {
+      "path": "png/gem/gsv.webp",
+      "kind": "raster"
+    },
+    "gsw": {
+      "path": "png/gem/gsw.webp",
+      "kind": "raster"
+    },
+    "gsy": {
+      "path": "png/gem/gsy.webp",
+      "kind": "raster"
+    },
+    "gzv": {
+      "path": "png/gem/gzv.webp",
+      "kind": "raster"
+    },
+    "helmet-crown-01": {
+      "path": "png/helmet/helmet-crown-01.webp",
+      "kind": "raster"
+    },
+    "helmet-crown-02": {
+      "path": "png/helmet/helmet-crown-02.webp",
+      "kind": "raster"
+    },
+    "helmet-crown-03": {
+      "path": "png/helmet/helmet-crown-03.webp",
+      "kind": "raster"
+    },
+    "helmet-hood-01": {
+      "path": "png/helmet/helmet-hood-01.webp",
+      "kind": "raster"
+    },
+    "helmet-hood-02": {
+      "path": "png/helmet/helmet-hood-02.webp",
+      "kind": "raster"
+    },
+    "helmet-hood-03": {
+      "path": "png/helmet/helmet-hood-03.webp",
+      "kind": "raster"
+    },
+    "helmet-hood-04": {
+      "path": "png/helmet/helmet-hood-04.webp",
+      "kind": "raster"
+    },
+    "helmet-horn-01": {
+      "path": "png/helmet/helmet-horn-01.webp",
+      "kind": "raster"
+    },
+    "helmet-horn-02": {
+      "path": "png/helmet/helmet-horn-02.webp",
+      "kind": "raster"
+    },
+    "helmet-horn-03": {
+      "path": "png/helmet/helmet-horn-03.webp",
+      "kind": "raster"
+    },
+    "helmet-iron-01": {
+      "path": "png/helmet/helmet-iron-01.webp",
+      "kind": "raster"
+    },
+    "helmet-iron-02": {
+      "path": "png/helmet/helmet-iron-02.webp",
+      "kind": "raster"
+    },
+    "helmet-iron-03": {
+      "path": "png/helmet/helmet-iron-03.webp",
+      "kind": "raster"
+    },
+    "helmet-iron-04": {
+      "path": "png/helmet/helmet-iron-04.webp",
+      "kind": "raster"
+    },
+    "helmet-mystic-01": {
+      "path": "png/helmet/helmet-mystic-01.webp",
+      "kind": "raster"
+    },
+    "helmet-mystic-02": {
+      "path": "png/helmet/helmet-mystic-02.webp",
+      "kind": "raster"
+    },
+    "helmet-mystic-03": {
+      "path": "png/helmet/helmet-mystic-03.webp",
+      "kind": "raster"
+    },
+    "helmet-relic-01": {
+      "path": "png/helmet/helmet-relic-01.webp",
+      "kind": "raster"
+    },
+    "helmet-relic-02": {
+      "path": "png/helmet/helmet-relic-02.webp",
+      "kind": "raster"
+    },
+    "helmet-relic-03": {
+      "path": "png/helmet/helmet-relic-03.webp",
+      "kind": "raster"
+    },
+    "r01": {
+      "path": "png/rune/r01.webp",
+      "kind": "raster"
+    },
+    "r02": {
+      "path": "png/rune/r02.webp",
+      "kind": "raster"
+    },
+    "r03": {
+      "path": "png/rune/r03.webp",
+      "kind": "raster"
+    },
+    "r04": {
+      "path": "png/rune/r04.webp",
+      "kind": "raster"
+    },
+    "r05": {
+      "path": "png/rune/r05.webp",
+      "kind": "raster"
+    },
+    "r06": {
+      "path": "png/rune/r06.webp",
+      "kind": "raster"
+    },
+    "r07": {
+      "path": "png/rune/r07.webp",
+      "kind": "raster"
+    },
+    "r08": {
+      "path": "png/rune/r08.webp",
+      "kind": "raster"
+    },
+    "r09": {
+      "path": "png/rune/r09.webp",
+      "kind": "raster"
+    },
+    "r10": {
+      "path": "png/rune/r10.webp",
+      "kind": "raster"
+    },
+    "r11": {
+      "path": "png/rune/r11.webp",
+      "kind": "raster"
+    },
+    "r12": {
+      "path": "png/rune/r12.webp",
+      "kind": "raster"
+    },
+    "r13": {
+      "path": "png/rune/r13.webp",
+      "kind": "raster"
+    },
+    "r14": {
+      "path": "png/rune/r14.webp",
+      "kind": "raster"
+    },
+    "r15": {
+      "path": "png/rune/r15.webp",
+      "kind": "raster"
+    },
+    "r16": {
+      "path": "png/rune/r16.webp",
+      "kind": "raster"
+    },
+    "r17": {
+      "path": "png/rune/r17.webp",
+      "kind": "raster"
+    },
+    "r18": {
+      "path": "png/rune/r18.webp",
+      "kind": "raster"
+    },
+    "r19": {
+      "path": "png/rune/r19.webp",
+      "kind": "raster"
+    },
+    "r20": {
+      "path": "png/rune/r20.webp",
+      "kind": "raster"
+    },
+    "r21": {
+      "path": "png/rune/r21.webp",
+      "kind": "raster"
+    },
+    "r22": {
+      "path": "png/rune/r22.webp",
+      "kind": "raster"
+    },
+    "r23": {
+      "path": "png/rune/r23.webp",
+      "kind": "raster"
+    },
+    "r24": {
+      "path": "png/rune/r24.webp",
+      "kind": "raster"
+    },
+    "r25": {
+      "path": "png/rune/r25.webp",
+      "kind": "raster"
+    },
+    "r26": {
+      "path": "png/rune/r26.webp",
+      "kind": "raster"
+    },
+    "r27": {
+      "path": "png/rune/r27.webp",
+      "kind": "raster"
+    },
+    "r28": {
+      "path": "png/rune/r28.webp",
+      "kind": "raster"
+    },
+    "r29": {
+      "path": "png/rune/r29.webp",
+      "kind": "raster"
+    },
+    "r30": {
+      "path": "png/rune/r30.webp",
+      "kind": "raster"
+    },
+    "r31": {
+      "path": "png/rune/r31.webp",
+      "kind": "raster"
+    },
+    "r32": {
+      "path": "png/rune/r32.webp",
+      "kind": "raster"
+    },
+    "r33": {
+      "path": "png/rune/r33.webp",
+      "kind": "raster"
+    },
+    "ring-gem-01": {
+      "path": "png/ring/ring-gem-01.webp",
+      "kind": "raster"
+    },
+    "ring-gem-02": {
+      "path": "png/ring/ring-gem-02.webp",
+      "kind": "raster"
+    },
+    "ring-gem-03": {
+      "path": "png/ring/ring-gem-03.webp",
+      "kind": "raster"
+    },
+    "ring-gem-04": {
+      "path": "png/ring/ring-gem-04.webp",
+      "kind": "raster"
+    },
+    "ring-mystic-01": {
+      "path": "png/ring/ring-mystic-01.webp",
+      "kind": "raster"
+    },
+    "ring-mystic-02": {
+      "path": "png/ring/ring-mystic-02.webp",
+      "kind": "raster"
+    },
+    "ring-mystic-03": {
+      "path": "png/ring/ring-mystic-03.webp",
+      "kind": "raster"
+    },
+    "ring-plain-01": {
+      "path": "png/ring/ring-plain-01.webp",
+      "kind": "raster"
+    },
+    "ring-plain-02": {
+      "path": "png/ring/ring-plain-02.webp",
+      "kind": "raster"
+    },
+    "ring-plain-03": {
+      "path": "png/ring/ring-plain-03.webp",
+      "kind": "raster"
+    },
+    "ring-plain-04": {
+      "path": "png/ring/ring-plain-04.webp",
+      "kind": "raster"
+    },
+    "ring-relic-01": {
+      "path": "png/ring/ring-relic-01.webp",
+      "kind": "raster"
+    },
+    "ring-relic-02": {
+      "path": "png/ring/ring-relic-02.webp",
+      "kind": "raster"
+    },
+    "ring-relic-03": {
+      "path": "png/ring/ring-relic-03.webp",
+      "kind": "raster"
+    },
+    "ring-royal-01": {
+      "path": "png/ring/ring-royal-01.webp",
+      "kind": "raster"
+    },
+    "ring-royal-02": {
+      "path": "png/ring/ring-royal-02.webp",
+      "kind": "raster"
+    },
+    "ring-royal-03": {
+      "path": "png/ring/ring-royal-03.webp",
+      "kind": "raster"
+    },
+    "ring-signet-01": {
+      "path": "png/ring/ring-signet-01.webp",
+      "kind": "raster"
+    },
+    "ring-signet-02": {
+      "path": "png/ring/ring-signet-02.webp",
+      "kind": "raster"
+    },
+    "ring-signet-03": {
+      "path": "png/ring/ring-signet-03.webp",
+      "kind": "raster"
+    },
+    "shield-buckler-01": {
+      "path": "png/shield/shield-buckler-01.webp",
+      "kind": "raster"
+    },
+    "shield-buckler-02": {
+      "path": "png/shield/shield-buckler-02.webp",
+      "kind": "raster"
+    },
+    "shield-buckler-03": {
+      "path": "png/shield/shield-buckler-03.webp",
+      "kind": "raster"
+    },
+    "shield-kite-01": {
+      "path": "png/shield/shield-kite-01.webp",
+      "kind": "raster"
+    },
+    "shield-kite-02": {
+      "path": "png/shield/shield-kite-02.webp",
+      "kind": "raster"
+    },
+    "shield-kite-03": {
+      "path": "png/shield/shield-kite-03.webp",
+      "kind": "raster"
+    },
+    "shield-mystic-01": {
+      "path": "png/shield/shield-mystic-01.webp",
+      "kind": "raster"
+    },
+    "shield-mystic-02": {
+      "path": "png/shield/shield-mystic-02.webp",
+      "kind": "raster"
+    },
+    "shield-mystic-03": {
+      "path": "png/shield/shield-mystic-03.webp",
+      "kind": "raster"
+    },
+    "shield-relic-01": {
+      "path": "png/shield/shield-relic-01.webp",
+      "kind": "raster"
+    },
+    "shield-relic-02": {
+      "path": "png/shield/shield-relic-02.webp",
+      "kind": "raster"
+    },
+    "shield-relic-03": {
+      "path": "png/shield/shield-relic-03.webp",
+      "kind": "raster"
+    },
+    "shield-relic-04": {
+      "path": "png/shield/shield-relic-04.webp",
+      "kind": "raster"
+    },
+    "shield-round-01": {
+      "path": "png/shield/shield-round-01.webp",
+      "kind": "raster"
+    },
+    "shield-round-02": {
+      "path": "png/shield/shield-round-02.webp",
+      "kind": "raster"
+    },
+    "shield-round-03": {
+      "path": "png/shield/shield-round-03.webp",
+      "kind": "raster"
+    },
+    "shield-round-04": {
+      "path": "png/shield/shield-round-04.webp",
+      "kind": "raster"
+    },
+    "shield-tower-01": {
+      "path": "png/shield/shield-tower-01.webp",
+      "kind": "raster"
+    },
+    "shield-tower-02": {
+      "path": "png/shield/shield-tower-02.webp",
+      "kind": "raster"
+    },
+    "shield-tower-03": {
+      "path": "png/shield/shield-tower-03.webp",
+      "kind": "raster"
+    },
+    "skc": {
+      "path": "png/gem/skc.webp",
+      "kind": "raster"
+    },
+    "skf": {
+      "path": "png/gem/skf.webp",
+      "kind": "raster"
+    },
+    "skl": {
+      "path": "png/gem/skl.webp",
+      "kind": "raster"
+    },
+    "sku": {
+      "path": "png/gem/sku.webp",
+      "kind": "raster"
+    },
+    "skz": {
+      "path": "png/gem/skz.webp",
+      "kind": "raster"
+    },
+    "weapon-bow-01": {
+      "path": "png/weapon/weapon-bow-01.webp",
+      "kind": "raster"
+    },
+    "weapon-bow-02": {
+      "path": "png/weapon/weapon-bow-02.webp",
+      "kind": "raster"
+    },
+    "weapon-bow-03": {
+      "path": "png/weapon/weapon-bow-03.webp",
+      "kind": "raster"
+    },
+    "weapon-crossbow-01": {
+      "path": "png/weapon/weapon-crossbow-01.webp",
+      "kind": "raster"
+    },
+    "weapon-crossbow-02": {
+      "path": "png/weapon/weapon-crossbow-02.webp",
+      "kind": "raster"
+    },
+    "weapon-crystal-01": {
+      "path": "png/weapon/weapon-crystal-01.webp",
+      "kind": "raster"
+    },
+    "weapon-crystal-02": {
+      "path": "png/weapon/weapon-crystal-02.webp",
+      "kind": "raster"
+    },
+    "weapon-dagger-01": {
+      "path": "png/weapon/weapon-dagger-01.webp",
+      "kind": "raster"
+    },
+    "weapon-dagger-02": {
+      "path": "png/weapon/weapon-dagger-02.webp",
+      "kind": "raster"
+    },
+    "weapon-dagger-03": {
+      "path": "png/weapon/weapon-dagger-03.webp",
+      "kind": "raster"
+    },
+    "weapon-mace-01": {
+      "path": "png/weapon/weapon-mace-01.webp",
+      "kind": "raster"
+    },
+    "weapon-mace-02": {
+      "path": "png/weapon/weapon-mace-02.webp",
+      "kind": "raster"
+    },
+    "weapon-polearm-01": {
+      "path": "png/weapon/weapon-polearm-01.webp",
+      "kind": "raster"
+    },
+    "weapon-polearm-02": {
+      "path": "png/weapon/weapon-polearm-02.webp",
+      "kind": "raster"
+    },
+    "weapon-relic-01": {
+      "path": "png/weapon/weapon-relic-01.webp",
+      "kind": "raster"
+    },
+    "weapon-sword-01": {
+      "path": "png/weapon/weapon-sword-01.webp",
+      "kind": "raster"
+    },
+    "weapon-sword-02": {
+      "path": "png/weapon/weapon-sword-02.webp",
+      "kind": "raster"
+    },
+    "weapon-sword-03": {
+      "path": "png/weapon/weapon-sword-03.webp",
+      "kind": "raster"
+    },
+    "weapon-sword-04": {
+      "path": "png/weapon/weapon-sword-04.webp",
+      "kind": "raster"
+    },
+    "weapon-sword-05": {
+      "path": "png/weapon/weapon-sword-05.webp",
+      "kind": "raster"
+    }
+  },
+  "STORY_ITEM_ICON_SVG_PATH_BY_ID": {
+    "amulet-medallion-01": "png/amulet/amulet-medallion-01.webp",
+    "amulet-medallion-02": "png/amulet/amulet-medallion-02.webp",
+    "amulet-medallion-03": "png/amulet/amulet-medallion-03.webp",
+    "amulet-medallion-04": "png/amulet/amulet-medallion-04.webp",
+    "amulet-pendant-01": "png/amulet/amulet-pendant-01.webp",
+    "amulet-pendant-02": "png/amulet/amulet-pendant-02.webp",
+    "amulet-pendant-03": "png/amulet/amulet-pendant-03.webp",
+    "amulet-pendant-04": "png/amulet/amulet-pendant-04.webp",
+    "amulet-pendant-05": "png/amulet/amulet-pendant-05.webp",
+    "amulet-relic-01": "png/amulet/amulet-relic-01.webp",
+    "amulet-relic-02": "png/amulet/amulet-relic-02.webp",
+    "amulet-royal-01": "png/amulet/amulet-royal-01.webp",
+    "amulet-royal-02": "png/amulet/amulet-royal-02.webp",
+    "amulet-rune-01": "png/amulet/amulet-rune-01.webp",
+    "amulet-rune-02": "png/amulet/amulet-rune-02.webp",
+    "amulet-rune-03": "png/amulet/amulet-rune-03.webp",
+    "amulet-talisman-01": "png/amulet/amulet-talisman-01.webp",
+    "amulet-talisman-02": "png/amulet/amulet-talisman-02.webp",
+    "amulet-talisman-03": "png/amulet/amulet-talisman-03.webp",
+    "amulet-talisman-04": "png/amulet/amulet-talisman-04.webp",
+    "armor-cloth-01": "png/armor/armor-cloth-01.webp",
+    "armor-cloth-02": "png/armor/armor-cloth-02.webp",
+    "armor-cloth-03": "png/armor/armor-cloth-03.webp",
+    "armor-cloth-04": "png/armor/armor-cloth-04.webp",
+    "armor-heavy-01": "png/armor/armor-heavy-01.webp",
+    "armor-heavy-02": "png/armor/armor-heavy-02.webp",
+    "armor-heavy-03": "png/armor/armor-heavy-03.webp",
+    "armor-leather-01": "png/armor/armor-leather-01.webp",
+    "armor-leather-02": "png/armor/armor-leather-02.webp",
+    "armor-leather-03": "png/armor/armor-leather-03.webp",
+    "armor-leather-04": "png/armor/armor-leather-04.webp",
+    "armor-leather-05": "png/armor/armor-leather-05.webp",
+    "armor-mystic-01": "png/armor/armor-mystic-01.webp",
+    "armor-mystic-02": "png/armor/armor-mystic-02.webp",
+    "armor-plate-01": "png/armor/armor-plate-01.webp",
+    "armor-plate-02": "png/armor/armor-plate-02.webp",
+    "armor-plate-03": "png/armor/armor-plate-03.webp",
+    "armor-plate-04": "png/armor/armor-plate-04.webp",
+    "armor-relic-01": "png/armor/armor-relic-01.webp",
+    "armor-relic-02": "png/armor/armor-relic-02.webp",
+    "belt-leather-01": "png/belt/belt-leather-01.webp",
+    "belt-leather-02": "png/belt/belt-leather-02.webp",
+    "belt-leather-03": "png/belt/belt-leather-03.webp",
+    "belt-leather-04": "png/belt/belt-leather-04.webp",
+    "belt-mystic-01": "png/belt/belt-mystic-01.webp",
+    "belt-mystic-02": "png/belt/belt-mystic-02.webp",
+    "belt-mystic-03": "png/belt/belt-mystic-03.webp",
+    "belt-plated-01": "png/belt/belt-plated-01.webp",
+    "belt-plated-02": "png/belt/belt-plated-02.webp",
+    "belt-plated-03": "png/belt/belt-plated-03.webp",
+    "belt-relic-01": "png/belt/belt-relic-01.webp",
+    "belt-relic-02": "png/belt/belt-relic-02.webp",
+    "belt-relic-03": "png/belt/belt-relic-03.webp",
+    "belt-sash-01": "png/belt/belt-sash-01.webp",
+    "belt-sash-02": "png/belt/belt-sash-02.webp",
+    "belt-sash-03": "png/belt/belt-sash-03.webp",
+    "belt-sash-04": "png/belt/belt-sash-04.webp",
+    "belt-utility-01": "png/belt/belt-utility-01.webp",
+    "belt-utility-02": "png/belt/belt-utility-02.webp",
+    "belt-utility-03": "png/belt/belt-utility-03.webp",
+    "boots-cloth-01": "png/boots/boots-cloth-01.webp",
+    "boots-cloth-02": "png/boots/boots-cloth-02.webp",
+    "boots-cloth-03": "png/boots/boots-cloth-03.webp",
+    "boots-greaves-01": "png/boots/boots-greaves-01.webp",
+    "boots-greaves-02": "png/boots/boots-greaves-02.webp",
+    "boots-greaves-03": "png/boots/boots-greaves-03.webp",
+    "boots-leather-01": "png/boots/boots-leather-01.webp",
+    "boots-leather-02": "png/boots/boots-leather-02.webp",
+    "boots-leather-03": "png/boots/boots-leather-03.webp",
+    "boots-leather-04": "png/boots/boots-leather-04.webp",
+    "boots-mystic-01": "png/boots/boots-mystic-01.webp",
+    "boots-mystic-02": "png/boots/boots-mystic-02.webp",
+    "boots-mystic-03": "png/boots/boots-mystic-03.webp",
+    "boots-relic-01": "png/boots/boots-relic-01.webp",
+    "boots-relic-02": "png/boots/boots-relic-02.webp",
+    "boots-relic-03": "png/boots/boots-relic-03.webp",
+    "boots-travel-01": "png/boots/boots-travel-01.webp",
+    "boots-travel-02": "png/boots/boots-travel-02.webp",
+    "boots-travel-03": "png/boots/boots-travel-03.webp",
+    "boots-travel-04": "png/boots/boots-travel-04.webp",
+    "gcb": "png/gem/gcb.webp",
+    "gcg": "png/gem/gcg.webp",
+    "gcr": "png/gem/gcr.webp",
+    "gcv": "png/gem/gcv.webp",
+    "gcw": "png/gem/gcw.webp",
+    "gcy": "png/gem/gcy.webp",
+    "gfb": "png/gem/gfb.webp",
+    "gfg": "png/gem/gfg.webp",
+    "gfr": "png/gem/gfr.webp",
+    "gfv": "png/gem/gfv.webp",
+    "gfw": "png/gem/gfw.webp",
+    "gfy": "png/gem/gfy.webp",
+    "glb": "png/gem/glb.webp",
+    "glg": "png/gem/glg.webp",
+    "gloves-claw-01": "png/gloves/gloves-claw-01.webp",
+    "gloves-claw-02": "png/gloves/gloves-claw-02.webp",
+    "gloves-claw-03": "png/gloves/gloves-claw-03.webp",
+    "gloves-cloth-01": "png/gloves/gloves-cloth-01.webp",
+    "gloves-cloth-02": "png/gloves/gloves-cloth-02.webp",
+    "gloves-cloth-03": "png/gloves/gloves-cloth-03.webp",
+    "gloves-gauntlet-01": "png/gloves/gloves-gauntlet-01.webp",
+    "gloves-gauntlet-02": "png/gloves/gloves-gauntlet-02.webp",
+    "gloves-gauntlet-03": "png/gloves/gloves-gauntlet-03.webp",
+    "gloves-gauntlet-04": "png/gloves/gloves-gauntlet-04.webp",
+    "gloves-leather-01": "png/gloves/gloves-leather-01.webp",
+    "gloves-leather-02": "png/gloves/gloves-leather-02.webp",
+    "gloves-leather-03": "png/gloves/gloves-leather-03.webp",
+    "gloves-leather-04": "png/gloves/gloves-leather-04.webp",
+    "gloves-mystic-01": "png/gloves/gloves-mystic-01.webp",
+    "gloves-mystic-02": "png/gloves/gloves-mystic-02.webp",
+    "gloves-mystic-03": "png/gloves/gloves-mystic-03.webp",
+    "gloves-relic-01": "png/gloves/gloves-relic-01.webp",
+    "gloves-relic-02": "png/gloves/gloves-relic-02.webp",
+    "gloves-relic-03": "png/gloves/gloves-relic-03.webp",
+    "glr": "png/gem/glr.webp",
+    "glw": "png/gem/glw.webp",
+    "gly": "png/gem/gly.webp",
+    "gpb": "png/gem/gpb.webp",
+    "gpg": "png/gem/gpg.webp",
+    "gpr": "png/gem/gpr.webp",
+    "gpv": "png/gem/gpv.webp",
+    "gpw": "png/gem/gpw.webp",
+    "gpy": "png/gem/gpy.webp",
+    "gsb": "png/gem/gsb.webp",
+    "gsg": "png/gem/gsg.webp",
+    "gsr": "png/gem/gsr.webp",
+    "gsv": "png/gem/gsv.webp",
+    "gsw": "png/gem/gsw.webp",
+    "gsy": "png/gem/gsy.webp",
+    "gzv": "png/gem/gzv.webp",
+    "helmet-crown-01": "png/helmet/helmet-crown-01.webp",
+    "helmet-crown-02": "png/helmet/helmet-crown-02.webp",
+    "helmet-crown-03": "png/helmet/helmet-crown-03.webp",
+    "helmet-hood-01": "png/helmet/helmet-hood-01.webp",
+    "helmet-hood-02": "png/helmet/helmet-hood-02.webp",
+    "helmet-hood-03": "png/helmet/helmet-hood-03.webp",
+    "helmet-hood-04": "png/helmet/helmet-hood-04.webp",
+    "helmet-horn-01": "png/helmet/helmet-horn-01.webp",
+    "helmet-horn-02": "png/helmet/helmet-horn-02.webp",
+    "helmet-horn-03": "png/helmet/helmet-horn-03.webp",
+    "helmet-iron-01": "png/helmet/helmet-iron-01.webp",
+    "helmet-iron-02": "png/helmet/helmet-iron-02.webp",
+    "helmet-iron-03": "png/helmet/helmet-iron-03.webp",
+    "helmet-iron-04": "png/helmet/helmet-iron-04.webp",
+    "helmet-mystic-01": "png/helmet/helmet-mystic-01.webp",
+    "helmet-mystic-02": "png/helmet/helmet-mystic-02.webp",
+    "helmet-mystic-03": "png/helmet/helmet-mystic-03.webp",
+    "helmet-relic-01": "png/helmet/helmet-relic-01.webp",
+    "helmet-relic-02": "png/helmet/helmet-relic-02.webp",
+    "helmet-relic-03": "png/helmet/helmet-relic-03.webp",
+    "r01": "png/rune/r01.webp",
+    "r02": "png/rune/r02.webp",
+    "r03": "png/rune/r03.webp",
+    "r04": "png/rune/r04.webp",
+    "r05": "png/rune/r05.webp",
+    "r06": "png/rune/r06.webp",
+    "r07": "png/rune/r07.webp",
+    "r08": "png/rune/r08.webp",
+    "r09": "png/rune/r09.webp",
+    "r10": "png/rune/r10.webp",
+    "r11": "png/rune/r11.webp",
+    "r12": "png/rune/r12.webp",
+    "r13": "png/rune/r13.webp",
+    "r14": "png/rune/r14.webp",
+    "r15": "png/rune/r15.webp",
+    "r16": "png/rune/r16.webp",
+    "r17": "png/rune/r17.webp",
+    "r18": "png/rune/r18.webp",
+    "r19": "png/rune/r19.webp",
+    "r20": "png/rune/r20.webp",
+    "r21": "png/rune/r21.webp",
+    "r22": "png/rune/r22.webp",
+    "r23": "png/rune/r23.webp",
+    "r24": "png/rune/r24.webp",
+    "r25": "png/rune/r25.webp",
+    "r26": "png/rune/r26.webp",
+    "r27": "png/rune/r27.webp",
+    "r28": "png/rune/r28.webp",
+    "r29": "png/rune/r29.webp",
+    "r30": "png/rune/r30.webp",
+    "r31": "png/rune/r31.webp",
+    "r32": "png/rune/r32.webp",
+    "r33": "png/rune/r33.webp",
+    "ring-gem-01": "png/ring/ring-gem-01.webp",
+    "ring-gem-02": "png/ring/ring-gem-02.webp",
+    "ring-gem-03": "png/ring/ring-gem-03.webp",
+    "ring-gem-04": "png/ring/ring-gem-04.webp",
+    "ring-mystic-01": "png/ring/ring-mystic-01.webp",
+    "ring-mystic-02": "png/ring/ring-mystic-02.webp",
+    "ring-mystic-03": "png/ring/ring-mystic-03.webp",
+    "ring-plain-01": "png/ring/ring-plain-01.webp",
+    "ring-plain-02": "png/ring/ring-plain-02.webp",
+    "ring-plain-03": "png/ring/ring-plain-03.webp",
+    "ring-plain-04": "png/ring/ring-plain-04.webp",
+    "ring-relic-01": "png/ring/ring-relic-01.webp",
+    "ring-relic-02": "png/ring/ring-relic-02.webp",
+    "ring-relic-03": "png/ring/ring-relic-03.webp",
+    "ring-royal-01": "png/ring/ring-royal-01.webp",
+    "ring-royal-02": "png/ring/ring-royal-02.webp",
+    "ring-royal-03": "png/ring/ring-royal-03.webp",
+    "ring-signet-01": "png/ring/ring-signet-01.webp",
+    "ring-signet-02": "png/ring/ring-signet-02.webp",
+    "ring-signet-03": "png/ring/ring-signet-03.webp",
+    "shield-buckler-01": "png/shield/shield-buckler-01.webp",
+    "shield-buckler-02": "png/shield/shield-buckler-02.webp",
+    "shield-buckler-03": "png/shield/shield-buckler-03.webp",
+    "shield-kite-01": "png/shield/shield-kite-01.webp",
+    "shield-kite-02": "png/shield/shield-kite-02.webp",
+    "shield-kite-03": "png/shield/shield-kite-03.webp",
+    "shield-mystic-01": "png/shield/shield-mystic-01.webp",
+    "shield-mystic-02": "png/shield/shield-mystic-02.webp",
+    "shield-mystic-03": "png/shield/shield-mystic-03.webp",
+    "shield-relic-01": "png/shield/shield-relic-01.webp",
+    "shield-relic-02": "png/shield/shield-relic-02.webp",
+    "shield-relic-03": "png/shield/shield-relic-03.webp",
+    "shield-relic-04": "png/shield/shield-relic-04.webp",
+    "shield-round-01": "png/shield/shield-round-01.webp",
+    "shield-round-02": "png/shield/shield-round-02.webp",
+    "shield-round-03": "png/shield/shield-round-03.webp",
+    "shield-round-04": "png/shield/shield-round-04.webp",
+    "shield-tower-01": "png/shield/shield-tower-01.webp",
+    "shield-tower-02": "png/shield/shield-tower-02.webp",
+    "shield-tower-03": "png/shield/shield-tower-03.webp",
+    "skc": "png/gem/skc.webp",
+    "skf": "png/gem/skf.webp",
+    "skl": "png/gem/skl.webp",
+    "sku": "png/gem/sku.webp",
+    "skz": "png/gem/skz.webp",
+    "weapon-bow-01": "png/weapon/weapon-bow-01.webp",
+    "weapon-bow-02": "png/weapon/weapon-bow-02.webp",
+    "weapon-bow-03": "png/weapon/weapon-bow-03.webp",
+    "weapon-crossbow-01": "png/weapon/weapon-crossbow-01.webp",
+    "weapon-crossbow-02": "png/weapon/weapon-crossbow-02.webp",
+    "weapon-crystal-01": "png/weapon/weapon-crystal-01.webp",
+    "weapon-crystal-02": "png/weapon/weapon-crystal-02.webp",
+    "weapon-dagger-01": "png/weapon/weapon-dagger-01.webp",
+    "weapon-dagger-02": "png/weapon/weapon-dagger-02.webp",
+    "weapon-dagger-03": "png/weapon/weapon-dagger-03.webp",
+    "weapon-mace-01": "png/weapon/weapon-mace-01.webp",
+    "weapon-mace-02": "png/weapon/weapon-mace-02.webp",
+    "weapon-polearm-01": "png/weapon/weapon-polearm-01.webp",
+    "weapon-polearm-02": "png/weapon/weapon-polearm-02.webp",
+    "weapon-relic-01": "png/weapon/weapon-relic-01.webp",
+    "weapon-sword-01": "png/weapon/weapon-sword-01.webp",
+    "weapon-sword-02": "png/weapon/weapon-sword-02.webp",
+    "weapon-sword-03": "png/weapon/weapon-sword-03.webp",
+    "weapon-sword-04": "png/weapon/weapon-sword-04.webp",
+    "weapon-sword-05": "png/weapon/weapon-sword-05.webp"
+  }
+}
